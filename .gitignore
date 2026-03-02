@@ -1,0 +1,14 @@
+# Maven
+target/
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# H2 Database
+*.mv.db
